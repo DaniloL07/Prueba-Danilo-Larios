@@ -43,3 +43,8 @@
       let d = new Date();
       document.getElementById("hora").innerHTML = "Time right now is:  " + d.getHours() + ":" + d.getMinutes() + ":" + d.getSeconds() 
     }
+<script src="./script.js">zz
+      //  function innerHTML
+      let d = new Date();
+      document.getElementById("hora").innerHTML = "Time right now is:  " + d.getHours() + ":" + d.getMinutes() + ":" + d.getSeconds() 
+ </script>

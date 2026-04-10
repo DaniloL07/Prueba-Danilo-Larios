@@ -8,7 +8,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Estructura Básica HTML5 con CSS Inline</title>
     <link rel="stylesheet" href="./Style.css">
-    <!-- referencia del javascript externo -->
     <script src="./script.js"></script>
 </head>
 <body >
@@ -45,8 +44,6 @@
                     deberas crear las clases css correspondientes sin que el diseño se vea afectado y crear un archivo de 
                     estilos que contenga todo el codigo CSS.
                 </li>
-            </ol>
-            <!-- Falto el cierre de la llave <ol></ol> -->
         </article>
 
         <hr>
@@ -65,7 +62,7 @@
                 <p ><kbd>|</kbd> <i>AUTOR: <a href="https://medium.com/@valeriairaismeneses/mi-experiencia-comenzando-a-aprender-html-y-css-ec7aea45257f" target="_blank">Valeria Meneses</a></i></p>
    </article>
 
-      <!-- Div innecesario a mi pparecer <div> -->
+    <div>
     <section  id="INICIO"  class="section1">
         <div class="divisor1">
             <div class="divisor2">       
@@ -88,7 +85,7 @@
                     <a href="#CONTACTO">Saber más</a>
                 </div>
             </div>
-         <!-- cierre </div> -->
+        </div>
     </section>
     </div>
     
@@ -96,13 +93,13 @@
 
     <section id="SERVICIOS" style="font-family: 'Segoe UI';">
     
-      <aside style="background-color: #2c3e50 ; padding: 1vmax;border-radius: 5px; ">
-        <h2 style=" color: whitesmoke;"> Servicios</h2>
-        <p style="color: whitesmoke;"> Ofrecemos desarrollo web, diseño responsivo y más...   </p >
+      <aside class="desing" >
+        <h2 class="coloHora"> Servicios</h2>
+        <p class="parrafo"> Ofrecemos desarrollo web, diseño responsivo y más...   </p >
             <hr>
 
-        <h2 style="font-family: 'Verdana'; color: rgb(154, 200, 255);">Codigo HTML Embebido</h2>
-        <h3 style="font-family: 'Segoe UI'; color: rgb(193, 240, 232);">Este link te explica como insertar codigo enbebido dentro de tu codigo html</h3>
+        <h2 class="section-title">Codigo HTML Embebido</h2>
+        <h3 class="style3">Este link te explica como insertar codigo enbebido dentro de tu codigo html</h3>
         <button type="button"> <a href="https://www.youtube.com/watch?v=5UGkOt0Mngg"  target="_blank"> Ver Video</a> 
         </button> 
          <br> 
@@ -146,38 +143,34 @@
   <br/>
 
 
-  <aside style="background-color: rgba(15, 36, 56, 0.993) ; padding: 1vmax; ">
-    <section  id="CONTACTO" style="padding: 80px 0;  min-height: 10vh; display: flex;  justify-content: center;">
-        <div style="max-width: 900px; padding: 0 15px; margin: auto;">
-            <div style="display: flex; justify-content: space-between;">
+  <aside class="aside">
+    <section class="Video-section" id="CONTACTO" >
+        <div class="daniel">
+            <div class="justify-section">
        
-                <div class="section-card" style="width:100%; background-color:#ffffff;">
+                <div class="section-card" >
                     <!-- <iframe width="420" height="315" src="https://www.youtube.com/watch?v=5UGkOt0Mngg">Video</iframe>  -->
-                    <iframe width="420" height="315" src="https://youtu.be/E8weQyNVWug" title="Por qué Tesla cayó" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""> </iframe>
+                    <iframe width="420" height="315" src="https://youtu.be/v6tk0CxaVU8" title="Por qué Tesla cayó" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""> </iframe>
                     <br>
                     <br>
-                    <button style="background-color: #000000;"   type="button" onclick="window.open('https://youtu.be/E8weQyNVWug', '_blank')" > Ver Video en YouTube</button>
+                    <button class="butthon-2"   type="button" onclick="window.open('https://youtu.be/v6tk0CxaVU8', '_blank')" > Ver Video en YouTube</button>
                     <br>
                     <br>
-                    <h2 style="color:#000000;"> CONTACTO</h2>
+                    <h2 class="style3"> CONTACTO</h2>
                     <p>Deja tu correo para conocer más sobre nuestras promociones.</p>
                     <form  action="/enviar" method="POST">
                         <label for="e-mail">Escribe tu Email:</label>
-                        <input style="height: 25px; width: 200px; border-radius: 5px; text-align: center;" type="email" id="email" name="e-mail" required="">                           
+                        <input class="br" type="email" id="email" name="e-mail" required="">                           
                         <!-- <a style="background-color: #000000;" href="#SERVICIOS">Enviar</a> -->
-                        <button style="background-color: #000000;"  onclick="myFunction()">Enviar</button>
+                        <button class="butthon-2"  onclick="myFunction()">Enviar</button>
                     </form>
                 </div>
+                  
+                </div>
             </div>
-         
-         </div>
        </section>
-    </aside>      
-    <!-- <script>
-        //  function innerHTML
-        let d = new Date();
-        document.getElementById("hora").innerHTML = "Time right now is:  " + d.getHours() + ":" + d.getMinutes() + ":" + d.getSeconds() 
-    </script> -->
+    </aside>  
+
     <footer>
         <p >© 2025 Todos los derechos reservados - Modified By Marcelo Vasquez </p>
     </footer>
